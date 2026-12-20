@@ -46,4 +46,4 @@ def test_search_with_scripted_proposals(repl):
 
 
 def test_statement_that_does_not_elaborate(repl):
-    assert open_theorem(repl, HEADER, "theorem t4 : this_is_not_defined 3") is None
+    assert open_theorem(repl, HEADER, "theorem t4 : Nat.no_such_function 3 = 3") is None
