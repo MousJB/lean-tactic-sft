@@ -34,4 +34,4 @@ jobs:
       - name: Integration tests
         run: |
           pip install pytest
-          REPL_EXE="$RUNNER_TEMP/repl/.lake/build/bin/repl" LEAN_PROJECT="$PWD" PYTHONPATH=. python -m pytest -q tests/test_repl_integration.py
+          REPL_EXE="$RUNNER_TEMP/repl/.lake/build/bin/repl" LEAN_PROJECT="$PWD" PYTHONPATH=. python -X faulthandler -m pytest -v -s tests/test_repl_integration.py
