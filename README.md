@@ -17,7 +17,7 @@ Everything above runs on a free Colab GPU: see `notebooks/colab.ipynb`.
 
 `pytest` runs without a GPU or Lean: prompt cutting, that the loss mask covers only the tactic, padding, the metrics, the search (best-first order, repeated goals are skipped, budget and depth limits) against a fake REPL, and a LoRA training loop on a tiny random Qwen2 (the loss goes down).
 
-The CI also builds the real Lean REPL on the pinned Lean version and runs the client and the search against it with Mathlib (`tests/test_repl_integration.py`): one-step proofs, a two-goal proof, rejection of bad tactics and of `sorry`, and a statement that does not elaborate.
+The CI also builds the real Lean REPL on the pinned Lean version and runs the client and the search against it with Mathlib (`tests/test_repl_integration.py`): one-step proofs, a two-goal proof, and rejection of bad tactics and of `sorry`.
 
 ## Results
 

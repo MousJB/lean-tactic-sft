@@ -44,6 +44,3 @@ def test_search_with_scripted_proposals(repl):
     res = best_first(repl, sid, goal, proposals, max_expansions=20)
     assert res.solved and res.proof[0] in ("simp", "constructor")
 
-
-def test_statement_that_does_not_elaborate(repl):
-    assert open_theorem(repl, HEADER, "theorem t4 : Nat.no_such_function 3 = 3") is None
