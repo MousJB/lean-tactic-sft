@@ -1,0 +1,15 @@
+[project]
+name = "tacticsft"
+version = "0.1.0"
+description = "LoRA fine-tuning of a small LM to propose Lean 4 tactics, with proof search on miniF2F"
+requires-python = ">=3.10"
+dependencies = ["torch", "transformers", "peft", "datasets"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[tool.setuptools]
+packages = ["tacticsft"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
